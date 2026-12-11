@@ -1,0 +1,23 @@
+Operating system files
+
+.DS_Store
+
+Credentials and local configuration
+
+.env
+.env.*
+*.key
+*.pem
+
+Private working material
+
+private/
+source/
+drafts/
+portfolio-data/
+
+Application dependencies and build output
+
+node_modules/
+dist/
+build/
