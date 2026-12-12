@@ -1,62 +1,38 @@
 # Diego Tame
 
-### Finance Student | Investment Research | Fintech Product Building
+### Finance Student | Investment Research | Financial Modeling | Fintech Product Development
 
-I am a finance student at San Diego State University with a 4.0 GPA, graduating in May 2027. My work sits at the intersection of investment research, financial modeling, technology, and product development.
-
-I enjoy turning complex financial information into structured research and practical decision tools.
+I am a finance student at San Diego State University with a 4.0 GPA, graduating in May 2027. I turn complex financial information into structured research, valuation work, and practical decision tools.
 
 ## Featured Project: AlphaMind
 
-AlphaMind is a rules based investment research and portfolio decision platform that I conceived and built from the ground up.
+[View the AlphaMind product showcase](https://github.com/Diego-Tame/alphamind-showcase)
 
-I started building it after seeing how difficult it can be for individual investors to learn disciplined investing while coordinating portfolio data, company research, economic indicators, and financial news across disconnected tools. AlphaMind brings those inputs into one structured workspace so users can understand what matters without becoming overwhelmed.
+AlphaMind is an investment research and portfolio decision platform that I conceived and developed from a standing start. It combines portfolio analytics, company research workflows, financial health screens, live macroeconomic indicators, transparent scoring explanations, and an investor learning center.
 
-The project began as an AI for Finance capstone prototype at IE University. It has since grown into a desktop application covering:
+The current desktop application uses React, TypeScript, Electron, Zustand, Recharts, and Vite. I used Claude Code as a development partner while owning the product concept, finance logic, requirements, data definitions, testing, user experience, and documentation. The source code and proprietary implementation remain private.
 
-* Portfolio allocation, concentration, performance, risk, and rebalancing
-* Company research, investment theses, watchlists, sources, and decision records
-* Fundamental analysis and established financial health screens
-* Macroeconomic data and transparent market risk interpretation
-* Guided investor education and a finance reference library
-
-AlphaMind does not execute trades or make investment decisions. It organizes information and explains financial signals while keeping judgment with the user.
-
-The current application uses React, TypeScript, Electron, Zustand, Recharts, and Vite. I used Claude Code as a development partner while owning the product concept, finance logic, requirements, data definitions, testing, user experience, and documentation.
-
-The source code and proprietary implementation remain private. A sanitized public demonstration is in development.
-
-## Investment Research
+## Selected Finance Work
 
 ### CFA Institute Research Challenge
 
-I serve as captain of SDSU's five person team analyzing WD 40 Company. I coordinate research workstreams, lead industry and competitive analysis, and helped build a two method discounted cash flow valuation.
+Captain of SDSU's five person team analyzing WD 40 Company. I coordinate research workstreams, lead industry and competitive analysis, and helped build a two method discounted cash flow valuation.
 
 ### IQVIA Investment Thesis
 
-I worked with a six person analyst team to build a 10 year model covering the income statement, balance sheet, cash flow, valuation, and return on capital. Our analysis supported a Buy recommendation with a 48 percent margin of safety.
+Worked with a six person analyst team to build a 10 year model covering the income statement, balance sheet, cash flow, valuation, and return on capital. Our analysis supported a Buy recommendation with a 48 percent margin of safety.
 
 [View the IQVIA research materials](https://drive.google.com/drive/folders/153lX9LoaIp3NqXha16CY8mMFJNtjiMcC?usp=drive_link)
 
-### SDSU Economic Research Paper
+### SDSU Economic Research Project
 
-I contribute to an economic research paper examining whether the expectations embedded in AI related valuations can be supported by the real economy.
+Contribute to research testing whether the expectations embedded in AI company valuations can be supported by the real economy. My work evaluates implied revenue growth, margins, cost of capital, competitive dynamics, and customer and supplier dependencies.
 
-Our Hyperscalers and AI Platforms group is building reverse DCF analyses that work backward from current market values to estimate the revenue growth, margins, and cash flows companies would need to achieve for those valuations to make sense. We compare the implied expectations with recent performance, cost of capital, market size, competitive dynamics, and customer and supplier dependencies.
+## Experience
 
-The paper also traces the capital sources and interconnected transactions fueling the AI boom. The broader question is whether the future revenue implied across the AI ecosystem can realistically exist at the same time, or whether companies are collectively being valued on overlapping expectations.
+At Noktos, I supported market research, pricing, investor projections, and early stage business analysis. At Vector Marketing and CUTCO, I generated more than $40,000 in sales, achieved a 75 percent close rate, ranked in the top 1 percent nationally, and managed a pipeline of more than 450 clients.
 
-## Experience Highlights
-
-### Noktos
-
-Noktos is a Mexico City travel fintech that helps companies manage business travel budgets and reduce accommodation price volatility through fixed rates. As a Business Development and Finance Intern, I supported market research, pricing, investor projections, and early stage business analysis.
-
-### Vector Marketing and CUTCO
-
-As a Senior Sales Advisor, I generated more than $40,000 in sales, achieved a 75 percent close rate, ranked in the top 1 percent nationally, and managed a pipeline of more than 450 clients.
-
-## Finance and Technology
+## Skills
 
 **Finance:** Financial modeling, discounted cash flow analysis, comparable company analysis, three statement modeling, WACC, CAPM, return on capital analysis, sensitivity analysis, capital markets, and value investing
 
@@ -64,17 +40,6 @@ As a Senior Sales Advisor, I generated more than $40,000 in sales, achieved a 75
 
 **Languages:** English and Spanish, with intermediate French
 
-## Credentials and Leadership
-
-* CFA Institute Research Challenge, SDSU Team Captain
-* Bloomberg Market Concepts certified
-* BlackRock for Universities participant
-* Dean's List for five semesters
-* Bloomberg Global Trading Challenge, SDSU team
-
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/diego-tame-95715b252/)
-
-© 2026 Diego Tame. All rights reserved.
-
+[LinkedIn](https://www.linkedin.com/in/diego-tame-95715b252/) | [AlphaMind Showcase](https://github.com/Diego-Tame/alphamind-showcase)
